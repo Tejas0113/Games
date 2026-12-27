@@ -1,0 +1,6 @@
+{
+  "name": "Endless Highway 3D",
+  "description": "An exhilarating 3D endless car driving game where you dodge traffic across infinite procedural highways.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Tic Tac Toe 3D",
+  "description": "A classic game reimagined in immersive 3D with realistic physics, lighting, and intelligent AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

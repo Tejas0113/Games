@@ -1,0 +1,6 @@
+{
+  "name": "Horizon Highway - 3D Scenic Driving",
+  "description": "An immersive, peaceful 3D infinite highway scenic driving experience with dynamic atmospheres, 10+ free vehicles, and relaxing ambient soundscapes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

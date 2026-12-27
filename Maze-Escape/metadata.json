@@ -1,0 +1,6 @@
+{
+  "name": "Maze Escape",
+  "description": "A procedurally generated 3D maze navigation game with dark futuristic visuals, smooth 3D camera controls, and browser-generated audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
